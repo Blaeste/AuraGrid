@@ -1,0 +1,17 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <!-- Bouton d'aura créé par le SecureAuraHeader. Clic droit = retirer le buff (fonctionne en combat). -->
+    <Button name="AuraGridButtonTemplate" inherits="SecureActionButtonTemplate" virtual="true">
+        <Size x="32" y="32"/>
+        <Attributes>
+            <Attribute name="type2" value="cancelaura"/>
+            <Attribute name="unit" value="player"/>
+            <Attribute name="useOnKeyDown" type="boolean" value="false"/>
+        </Attributes>
+        <Scripts>
+            <OnLoad function="AuraGrid_InitButton"/>
+            <OnAttributeChanged function="AuraGrid_OnAttributeChanged"/>
+            <OnEnter function="AuraGrid_OnEnter"/>
+            <OnLeave function="AuraGrid_OnLeave"/>
+        </Scripts>
+    </Button>
+</Ui>

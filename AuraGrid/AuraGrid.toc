@@ -1,0 +1,18 @@
+## Interface: 16001, 120105, 120107
+## Title: AuraGrid
+## Notes: Move your buffs / debuffs and arrange them in horizontal or vertical grids.
+## Notes-frFR: Déplace tes buffs / debuffs et range-les en grilles horizontales ou verticales.
+## Version: 1.7.1
+## SavedVariables: AuraGridDB
+## IconTexture: Interface\AddOns\AuraGrid\Logo
+## AddonCompartmentFunc: AuraGrid_OnCompartmentClick
+
+Locale.lua
+Locales\enUS.lua
+Core.lua
+Templates.xml
+Theme.lua
+Options.lua
+Demo.lua
+Fallback.lua
+Minimap.lua
