@@ -69,6 +69,7 @@ Everything stays on your computer. AuraGrid sends nothing over the network, neve
 
 ## More addons from the same author
 
+- [Bag Rat](https://github.com/Blaeste/BagRat): bags, bank and inventory sorting, with quest items marked keep or toss.
 - [MiniDock](https://github.com/Blaeste/MiniDock): every minimap button in one clean dock.
 - [MiniMeter](https://github.com/Blaeste/MiniMeter): lightweight damage and healing meter built on the game's own meter.
 - [Do I Get Scammed?](https://github.com/Blaeste/DoIGetScammed): loot roll window, every Need, Greed and Pass in one place.
